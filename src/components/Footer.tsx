@@ -96,7 +96,7 @@ const Footer = () => {
           <Typography sx={{ my: "auto" }} textAlign={{ xs: "right" }}>
             &copy; 2016 - {new Date().getFullYear()}
           </Typography>
-          <Box sx={{ ml: { xs: "auto", md: "unset" } }}>
+          {/* <Box sx={{ ml: { xs: "auto", md: "unset" } }}>
             <iframe
               src="https://github.com/sponsors/jwu910/button"
               title="Sponsor Josh"
@@ -104,7 +104,7 @@ const Footer = () => {
               width="114"
               style={{ border: 0, borderRadius: "6px" }}
             ></iframe>
-          </Box>
+          </Box> */}
         </Stack>
       </FooterContextProvider>
     </Paper>
