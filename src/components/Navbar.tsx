@@ -104,7 +104,7 @@ const Navbar = () => {
   };
 
   const MyIcon = () => (
-    <Link sx={{ display: "flex" }} href="https://joshuawu.me">
+    <Link sx={{ display: "flex" }} href="https://www.joshuawu.me">
       <img src={logo} height="40" alt="logo" />
     </Link>
   );
